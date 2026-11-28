@@ -1,0 +1,8 @@
+packages: ["packages/*", "apps/*"]
+allowBuilds:
+  esbuild: true
+  core-js-pure: false
+  workerd: true
+minimumReleaseAgeExclude:
+  - "@cloudflare/workers-types@5.20261127.1"
+  - hono@4.13.23

@@ -1,0 +1,27 @@
+{
+  "name": "cloud-weave",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "pnpm --filter @cloud-weave/control-plane dev",
+    "build": "pnpm -r build",
+    "typecheck": "pnpm -r typecheck && node scripts/check-no-any.mjs",
+    "test": "pnpm -r test",
+    "test:coverage": "pnpm --filter @cloud-weave/protocol test:coverage",
+    "test:fuzz": "pnpm --filter @cloud-weave/protocol test:fuzz",
+    "test:e2e": "pnpm --filter @cloud-weave/control-plane test:e2e",
+    "verify:ui": "pnpm typecheck && pnpm test:coverage && pnpm test:fuzz && pnpm test:e2e",
+    "cf:provision": "node scripts/cf/provision.mjs",
+    "cf:secrets": "node scripts/cf/secrets.mjs",
+    "cf:deploy": "node scripts/cf/deploy.mjs",
+    "cf:smoke": "node scripts/cf/smoke.mjs"
+  },
+  "devDependencies": {
+    "@vitest/coverage-v8": "^4.1.0",
+    "cf": "1.0.0-rc.6",
+    "fast-check": "^4.0.0",
+    "typescript": "^5.8.3",
+    "vitest": "^4.1.0"
+  }
+}

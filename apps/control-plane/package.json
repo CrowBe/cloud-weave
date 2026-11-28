@@ -1,0 +1,36 @@
+{
+  "name": "@cloud-weave/control-plane",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "pnpm exec cf dev",
+    "dev:e2e": "CLOUD_WEAVE_MOCK_INFERENCE=1 CLOUD_WEAVE_ENABLE_TEST_SEED=1 pnpm exec cf dev -- --port 8787 --strictPort",
+    "build": "pnpm exec cf build",
+    "deploy": "pnpm exec cf deploy",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@cloud-weave/protocol": "workspace:*",
+    "agents": "^0.34.1",
+    "hono": "^4.13.23",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "zod": "^4.0.0"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.5",
+    "@cloudflare/workers-types": "5.20261127.1",
+    "@playwright/test": "1.65.1",
+    "@types/node": "^26.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "cf": "1.0.0-rc.6",
+    "typescript": "^5.8.3",
+    "vite": "^8.0.0",
+    "vitest": "^4.1.0"
+  }
+}

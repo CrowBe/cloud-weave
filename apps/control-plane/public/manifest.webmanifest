@@ -1,0 +1,21 @@
+{
+  "id": "/",
+  "name": "Cloud Weave Control Plane",
+  "short_name": "Cloud Weave",
+  "description": "Fleet capability leases, provider auth, agent console and unified traces.",
+  "start_url": "/fleet",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#06090f",
+  "theme_color": "#06090f",
+  "categories": ["developer", "productivity", "utilities"],
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Agent console", "url": "/console" },
+    { "name": "Trace explorer", "url": "/traces" }
+  ]
+}
